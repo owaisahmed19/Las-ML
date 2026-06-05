@@ -1,8 +1,8 @@
-# LAS Project — Machine Learning Portfolio
+# LAS Project — Machine Learning
 
 **Student:** Owais Ahmed Khan  
 **Professor:** Michel Salomon  
-**Course:** LAS — Machine Learning & Machine Learning for IoT
+**Course:** LAS — Machine Learning
 
 ---
 
