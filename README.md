@@ -8,7 +8,7 @@
 
 ## Overview
 
-This repository contains the complete set of lab work and tasks completed for the LAS Machine Learning course. The projects span supervised learning techniques — classification, regression, ensemble methods, dimensionality reduction, and time series forecasting — applied to real-world datasets.
+This repository contains the complete set of lab work and tasks completed for the LAS Machine Learning course. The projects span supervised learning techniques — classification, regression, ensemble methods, dimensionality reduction, and time series forecasting — applied to real world datasets.
 
 ---
 
@@ -37,8 +37,6 @@ A multi-class face recognition pipeline on the **Labeled Faces in the Wild (LFW)
 **File:** `task2_smart_city_noise/task2_smart_city_noise (1).ipynb`
 
 A time series forecasting project for urban noise pollution using data from smart parking meter sensors. I computed **LAeq** from 77-bin noise histograms, resampled to hourly resolution, and trained **LightGBM** models with two configurations (shallow vs. deep trees) to predict noise levels. I performed iterative multi-step forecasting 6 days ahead and compared LightGBM against XGBoost, Random Forest, and Linear Regression using RMSE.
-
----
 
 ## Skills Demonstrated
 
